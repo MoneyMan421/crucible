@@ -10,6 +10,10 @@ alike. *And the earning is on the record.*
 
 *By Collin. A measurement record, not a warranty.*
 
+**The companion guide is free and open:** [GUIDE.md](GUIDE.md)
+— how the proving ground works, the battery and its first run
+as a worked example, and how to administer a battery yourself.
+
 ## Why this exists
 
 Access and trust are usually granted by policy: a config flag, a
