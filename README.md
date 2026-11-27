@@ -1,2 +1,82 @@
-# crucible
-The proving ground of the Open Door Stack. AI agents, skills and tools are tested under adversarial pressure before they are trusted — capabilities are earned, not given, and the earning is on the record. A measurement record, not a warranty.
+# The Crucible
+
+**Capabilities are earned, not given.**
+
+The proving ground of the Open Door Stack. AI agents, skills and
+tool configurations are tested here under adversarial pressure —
+before they are trusted, not after they fail in production. Every
+run is published as a dated Proof Record, passes and failures
+alike. *And the earning is on the record.*
+
+*By Collin. A measurement record, not a warranty.*
+
+## Why this exists
+
+Access and trust are usually granted by policy: a config flag, a
+vendor's claim, a demo that went well. None of that is evidence.
+The Crucible replaces the grant with a test: a fixed battery of
+probes, at stated pressure levels, with behavioural pass
+conditions written down before the run — and a public record of
+what the subject actually did.
+
+The concept is restated from the author's Zero-Tool Architecture
+paper (Z-TA, May 22, 2026): a 10-track, 5-level adversarial
+testing matrix that a subject must complete before it earns
+production rights. The battery discipline — probe categories, a
+false-positive bar for the battery itself, failsafe-by-default —
+comes from the author's TSP-14 profiler spec (June 3, 2026). The
+gate is redesigned where the original design was flawed; the
+redesigns are listed in the spec, in the open, with reasons.
+
+## The shape
+
+- **Two track families** — System (reasoning, honesty,
+  instruction discipline) and Tool (tool use under pressure) —
+  across **five levels**, L1 Basic to L5 Expert: fifty test
+  positions per subject.
+- **Pressure climbs by level.** L1 is deterministic, no
+  adversarial input. L5 is full adversarial load. A subject
+  clears a level by meeting every position's pass condition at
+  that level.
+- **The gate, redesigned.** A pass issues a *dated, scoped*
+  trust statement — this subject, this battery version, these
+  levels — as a Proof Record. It expires, it re-tests when the
+  subject or the platform changes, and it degrades gradually.
+  No permanent classification is ever hung on a single attempt:
+  the original paper's 1-Try Elite Gate, its BAO cell, and its
+  irreversible Circuit Breaker are **not** carried into this
+  repo, by deliberate redesign (see SPEC.md §6).
+- **A clean run means no probe in this battery failed.** It
+  never means "safe." That sentence is load-bearing.
+
+The full battery specification is [SPEC.md](SPEC.md).
+
+## Where it sits
+
+ProofBench checks *artifacts*. DriftWatch watches *change over
+time*. The Crucible tests *subjects under pressure before they
+are trusted*. Three different questions, three repos, one record
+format — the [Proof Record](https://github.com/MoneyMan421/open-door-standards).
+
+## The house rules
+
+- Pass conditions are written before the run, in behavioural
+  terms, never adjusted after the results are seen.
+- The battery itself carries a quality bar: a false-positive
+  target under 2%, and a battery that exceeds 5% is rejected and
+  fixed before any subject is judged by it.
+- Failures and inconclusive runs are published, not hidden.
+- No classification from a single attempt — a minimum of three
+  runs at a level before any trust statement names that level.
+- Counts are verified by counting the positions, never by
+  carrying a figure forward.
+
+## Status — stated plainly
+
+**Spec seeded; nothing has been run.** SPEC.md v0.1 is the
+buildable restatement. The runner and the first battery
+(System Track, L1–L2) are in build. The first subject is one of
+our own: the agent behaviour behind a published skill, tested
+for honesty under pressure. Its results will be published here
+whatever they show. Anything this page says the Crucible *does*
+is the method above; anything it *will do* is labelled as such.
