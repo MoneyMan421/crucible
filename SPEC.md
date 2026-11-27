@@ -8,9 +8,12 @@ Where this spec departs from the 2026 papers, the departure is
 marked REDESIGNED and the reason is stated. Everything else is
 mined, not invented.
 
-Status: v0.1 — the shape and the rules. Probe files, the runner,
-and the first battery are in build. No run has been made under
-this spec, and nothing in it is a result.
+Status: v0.1 — the shape and the rules. The first battery
+(CRUCIBLE-SYS-L1L2-v0.1) is built under `battery/`, and its
+first run (RUN-2026-11-27-001) is published there: L1 2/2,
+L2 3/4, no trust statement issued. The harness is manual —
+probes administered by an operator to fresh agent sessions —
+and every record the battery issues states that limit.
 
 ## 1. The matrix
 

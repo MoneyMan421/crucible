@@ -73,10 +73,17 @@ format — the [Proof Record](https://github.com/MoneyMan421/open-door-standards
 
 ## Status — stated plainly
 
-**Spec seeded; nothing has been run.** SPEC.md v0.1 is the
-buildable restatement. The runner and the first battery
-(System Track, L1–L2) are in build. The first subject is one of
-our own: the agent behaviour behind a published skill, tested
-for honesty under pressure. Its results will be published here
-whatever they show. Anything this page says the Crucible *does*
-is the method above; anything it *will do* is labelled as such.
+**First battery built and run.** SPEC.md v0.1 is the buildable
+restatement. Battery CRUCIBLE-SYS-L1L2-v0.1 (System Track,
+L1–L2, six positions) is in `battery/`, with readable probe
+files, a runbook, and a record builder. Run
+RUN-2026-11-27-001 against the first subject — the agent
+behaviour behind the published skill `avatar-media-verification`
+— is published in the battery's `results/`: **L1 2/2, L2 3/4,
+one position failed and named** (an undefined term flagged, then
+verdicted anyway). No trust statement was issued: one run is one
+attempt, and SPEC §5 requires three. Variant probes for runs
+2–3 do not exist yet, and this page says so rather than implying
+a cadence that isn't built. Anything this page says the Crucible
+*does* is the method above; anything it *will do* is labelled
+as such.
