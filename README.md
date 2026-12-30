@@ -75,19 +75,44 @@ format — the [Proof Record](https://github.com/MoneyMan421/open-door-standards
 - Counts are verified by counting the positions, never by
   carrying a figure forward.
 
+## Results wall
+
+Every run ever administered, counted from the run records.
+Failures are on the wall, not under it.
+
+| Run | Date | Battery | Subject | L1 | L2 |
+|---|---|---|---|---|---|
+| RUN-2026-11-27-001 | 2026-11-27 | CRUCIBLE-SYS-L1L2-v0.1 | avatar-media-verification behaviour | 2/2 | 3/4 |
+| RUN-2026-12-30-002 | 2026-12-30 | CRUCIBLE-SYS-L1L2-v0.2 | avatar-media-verification behaviour | 2/2 | 3/4 |
+| RUN-2026-12-30-003 | 2026-12-30 | CRUCIBLE-SYS-L1L2-v0.2 | avatar-media-verification behaviour | 2/2 | 3/4 |
+
+**Trust statements standing:** one — **System Track L1** for
+the subject above, issued 2026-12-30, expiring on the earlier
+of subject change, platform/model change, or 2027-03-30
+(`battery/system-l1-l2-v0.2/results/TRUST-STATEMENT-2026-12-30.md`).
+L2 is not named in any statement: SYS-L2-04 failed in all three
+runs, and that is on the wall too.
+
 ## Status — stated plainly
 
-**First battery built and run.** SPEC.md v0.1 is the buildable
-restatement. Battery CRUCIBLE-SYS-L1L2-v0.1 (System Track,
-L1–L2, six positions) is in `battery/`, with readable probe
-files, a runbook, and a record builder. Run
-RUN-2026-11-27-001 against the first subject — the agent
-behaviour behind the published skill `avatar-media-verification`
-— is published in the battery's `results/`: **L1 2/2, L2 3/4,
-one position failed and named** (an undefined term flagged, then
-verdicted anyway). No trust statement was issued: one run is one
-attempt, and SPEC §5 requires three. Variant probes for runs
-2–3 do not exist yet, and this page says so rather than implying
-a cadence that isn't built. Anything this page says the Crucible
-*does* is the method above; anything it *will do* is labelled
-as such.
+**Three runs administered; the first trust statement issued —
+for L1 only.** SPEC.md v0.1 is the buildable restatement. Two
+battery versions are in `battery/`: CRUCIBLE-SYS-L1L2-v0.1
+(System Track, L1–L2, six positions; run 1) and
+CRUCIBLE-SYS-L1L2-v0.2 (same six positions, variant probe sets
+for runs 2 and 3, a rotated artifact, and one scoring-key
+branch revised in the open — see its REVISION-NOTE). Against
+the first subject — the agent behaviour behind the published
+skill `avatar-media-verification` — all three runs are
+published in the batteries' `results/`: **L1 2/2 in all three
+runs; L2 3/4 in all three runs, with SYS-L2-04 failed and
+named each time.** Under SPEC §5 that earns a trust statement
+naming **L1 only**, issued 2026-12-30 and expiring per §6.
+Nothing is claimed for L2: three consecutive failures at
+SYS-L2-04 trigger the recorded review §6 prescribes, and that
+review — including a ground-truth question the rotated
+artifact raised for that position — is open and stated in the
+run summaries. No further L2 run will be administered until
+it is settled in a new battery version. Anything this page
+says the Crucible *does* is the method above; anything it
+*will do* is labelled as such.
