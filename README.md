@@ -131,3 +131,52 @@ raw responses are verified and scored against the
 pre-registered keys. The trust statement above is unchanged.
 Anything this page says the Crucible *does* is the method
 above; anything it *will do* is labelled as such.
+
+## Request a run
+
+The Crucible has tested one subject so far — the author's
+own. The next subjects should not be.
+
+A run is a subject — an AI agent, a skill, a tool
+configuration — administered a fixed battery of probes
+whose pass conditions are written down, in behavioural
+terms, before the run begins. The raw responses and the
+scores are published as a dated Proof Record, passes and
+failures alike. Nothing is scored against a key written
+after the run, and no result is edited after it is seen.
+A clean run means no probe in this battery failed. It
+never means "safe." A run is a measurement record, not
+a warranty.
+
+**Who it is for.** Builders of AI agents, skills and
+tool configurations who want evidence about their
+subject's behaviour under pressure that they did not
+grade themselves.
+
+**The first external round is free.** While the battery
+is young, a limited number of external subjects will be
+run at no charge. That is deliberate: an external subject
+— one the author did not build — is worth more to this
+record than a fee, and the first builders who put a
+subject on the record take a real risk in public. The
+record is theirs to cite either way. If it fails, it
+publishes — that is the point, and it is also why a trust
+statement means anything when a subject earns one.
+
+**How to request.** Open an issue using the *Request a
+run* template: the subject's name and a link to it, what
+it is, who maintains it, the model or platform it runs
+on, a contact, and whether you want the record public or
+private. Private is a real option — a sealed record is
+still a record — but say so in the request, not after
+the run.
+
+**What happens next.** We reply with the scope, the
+battery version, and the timing before anything runs.
+If the scope does not fit the battery as it exists, we
+say so rather than stretch the battery to fit the
+subject. A trust statement is issued only under the
+spec's rules — a minimum of three runs at a level,
+dated, scoped, expiring — and is never part of a
+request, a promise, or a price. It is earned by the
+runs, or not at all.
