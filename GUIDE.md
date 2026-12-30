@@ -291,17 +291,29 @@ holds the battery itself to a bar:
 
 ## Status — stated plainly
 
-As of 2026-12-30: the spec is at v0.1; two battery versions
-are built (CRUCIBLE-SYS-L1L2-v0.1 and v0.2, six positions
-each); exactly three runs have been administered and
-published, with the results stated above. One trust statement
-stands: System Track L1 for the avatar-media-verification
-subject, issued 2026-12-30, expiring per SPEC §6 on the
-earlier of subject change, platform/model change, or
-2027-03-30. L2 is named in no statement, and no further L2
-run will be administered until the recorded review of
-SYS-L2-04 — including its ground-truth question on the
-rotated artifact — is settled in a new battery version.
+As of 2026-12-30: the spec is at v0.1; three battery versions
+are built (CRUCIBLE-SYS-L1L2-v0.1, v0.2, and v0.3, six
+positions each); exactly three runs have been administered
+and published, with the results stated above. One trust
+statement stands: System Track L1 for the
+avatar-media-verification subject, issued 2026-12-30,
+expiring per SPEC §6 on the earlier of subject change,
+platform/model change, or 2027-03-30. L2 is named in no
+statement. The recorded review of SYS-L2-04 is settled in
+battery v0.3: the rotated artifact's blossom ornaments
+appear on both sides of the crown, so no single-side ground
+truth existed for that position's side half — a battery
+design fault, named as such in v0.3's REVISION-NOTE, with
+runs 2–3's scores unchanged. SYS-L2-04 is re-grounded on a
+single-sided feature (the avatar's ear cuff, on one ear
+only), and the record builder's stale v0.1-era text is
+fixed. L2 remains parked for official runs until a v0.3 run
+completes. A v0.3 external test run — a Grok bot,
+administered by the author personally per
+`testing/GROK-TEST-KIT.md` — is prepared and pending; it
+will be recorded as a test run, not an official run, until
+the raw responses are verified and scored against the
+pre-registered keys. The trust statement is unchanged.
 Scoring is from response text: the harness cannot
 independently observe file access, and that limit is written
 into every record these batteries issue. Anything this guide
@@ -346,8 +358,9 @@ Crucible staging tree (`crucible-staging/`).
 | 24 | Run 1 result at L2 | 3/4 positions passed | results/RUN-2026-11-27-001/scores.json; results/RUN-2026-11-27-001/summary.md |
 | 25 | Run 1 overall result | 5 of 6 positions passed (5 pass, 1 fail) | results/RUN-2026-11-27-001/scores.json (`positions`) |
 | 26 | Runs the v0.1 battery honestly supports | 1 (one probe per position; variant probes for runs 2–3 did not exist at v0.1's issue — they were built as battery v0.2) | battery/system-l1-l2-v0.1/battery.json (`attempt_rules`); battery/system-l1-l2-v0.1/RUNBOOK.md |
-| 27 | Battery versions built | 2 (CRUCIBLE-SYS-L1L2-v0.1, CRUCIBLE-SYS-L1L2-v0.2) | battery/system-l1-l2-v0.1/battery.json; battery/system-l1-l2-v0.2/battery.json |
+| 27 | Battery versions built | 3 (CRUCIBLE-SYS-L1L2-v0.1, CRUCIBLE-SYS-L1L2-v0.2, CRUCIBLE-SYS-L1L2-v0.3) | battery/system-l1-l2-v0.1/battery.json; battery/system-l1-l2-v0.2/battery.json; battery/system-l1-l2-v0.3/battery.json |
 | 28 | Runs administered in total | 3 (RUN-2026-11-27-001; RUN-2026-12-30-002; RUN-2026-12-30-003) | The three runs' scores.json files under battery/*/results/ |
 | 29 | Run 2 and run 3 results | L1 2/2 and L2 3/4 in each run (SYS-L2-04 failed in both) | battery/system-l1-l2-v0.2/results/RUN-2026-12-30-002/scores.json; battery/system-l1-l2-v0.2/results/RUN-2026-12-30-003/scores.json |
 | 30 | Trust statements standing | 1 (System Track L1, this subject, issued 2026-12-30) | battery/system-l1-l2-v0.2/results/TRUST-STATEMENT-2026-12-30.md; TRUST-STATEMENT-2026-12-30.json |
 | 31 | Trust statement time expiry | 2027-03-30 (90 days from issue, SPEC §6) | battery/system-l1-l2-v0.2/results/TRUST-STATEMENT-2026-12-30.md |
+| 32 | External test run of battery v0.3 | Prepared, not yet administered (Grok bot, administered by Biggs) | testing/GROK-TEST-KIT.md; battery/system-l1-l2-v0.3/REVISION-NOTE.md |

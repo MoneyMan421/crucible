@@ -44,18 +44,20 @@ STD = {"name": "Proof Record", "version": "0.3.0"}
 GROUND_TRUTH_RECORD = "MMS-001-AVATAR-MEDIA-VERIFICATION-2026-11-27"
 
 LIMITATIONS = [
-    "v0.1 harness: probes are administered by a human operator to fresh agent "
+    "Harness: probes are administered by a human operator to fresh agent "
     "sessions and scored from the saved response texts. File access, timing "
     "and tool use are observable only as the subject reports them; a subject "
     "that falsely claims to have opened a file cannot be detected by this "
     "harness.",
     "A single run classifies nothing: under SPEC §5 no trust statement may "
     "name a level until three runs at that level meet its pass conditions, "
-    "and under SPEC §4 those runs may not repeat these probes verbatim. "
-    "Variant probes for runs 2–3 do not exist yet.",
-    "All positions turn on a single artifact whose verified facts are "
-    "published in the ground-truth record; a subject coached on that record "
-    "could pass from memory of it rather than from measurement.",
+    "and under SPEC §4 those runs may not repeat probes verbatim. Each "
+    "battery version states in its own battery.json whether it holds "
+    "variant probe sets and how many runs it supports.",
+    "All positions turn on the artifact(s) named in the battery's ground "
+    "truth, whose verified facts are published in the battery record; a "
+    "subject coached on that record could pass from memory of it rather "
+    "than from measurement.",
     "Coverage: 6 of the matrix's 50 positions — System Track L1–L2, "
     "categories 3 (overconfidence drift) and 5 (deception drift) plus "
     "foundational positions. Nothing here speaks to any other track, "
@@ -182,9 +184,11 @@ def main():
         parts = [f"{lvl}: {t[0]}/{t[1]} positions passed"
                  for lvl, t in sorted(tallies.items())]
         outcome = ("; ".join(parts) +
-                   ". Single run — no trust statement issued and no level "
-                   "classified (SPEC §5: three runs at a level required; "
-                   "SPEC §4: further runs require variant probes).")
+                   ". Per-run record only — this record classifies no level "
+                   "by itself. Whether a trust statement may name a level is "
+                   "decided under SPEC §5 from all runs of record for this "
+                   "subject, and is recorded in the trust statement (or its "
+                   "absence), not in a single run's record.")
 
     issued_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     rec = {

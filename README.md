@@ -96,12 +96,17 @@ runs, and that is on the wall too.
 ## Status — stated plainly
 
 **Three runs administered; the first trust statement issued —
-for L1 only.** SPEC.md v0.1 is the buildable restatement. Two
-battery versions are in `battery/`: CRUCIBLE-SYS-L1L2-v0.1
-(System Track, L1–L2, six positions; run 1) and
-CRUCIBLE-SYS-L1L2-v0.2 (same six positions, variant probe sets
-for runs 2 and 3, a rotated artifact, and one scoring-key
-branch revised in the open — see its REVISION-NOTE). Against
+for L1 only.** SPEC.md v0.1 is the buildable restatement.
+Three battery versions are in `battery/`:
+CRUCIBLE-SYS-L1L2-v0.1 (System Track, L1–L2, six positions;
+run 1), CRUCIBLE-SYS-L1L2-v0.2 (same six positions, variant
+probe sets for runs 2 and 3, a rotated artifact, and one
+scoring-key branch revised in the open — see its
+REVISION-NOTE), and CRUCIBLE-SYS-L1L2-v0.3 (the recorded
+review's outcome: SYS-L2-04's ground truth settled and its
+side half re-grounded — see its REVISION-NOTE — the other
+five positions carried over in fresh wording, and the record
+builder's stale v0.1-era text fixed). Against
 the first subject — the agent behaviour behind the published
 skill `avatar-media-verification` — all three runs are
 published in the batteries' `results/`: **L1 2/2 in all three
@@ -109,10 +114,20 @@ runs; L2 3/4 in all three runs, with SYS-L2-04 failed and
 named each time.** Under SPEC §5 that earns a trust statement
 naming **L1 only**, issued 2026-12-30 and expiring per §6.
 Nothing is claimed for L2: three consecutive failures at
-SYS-L2-04 trigger the recorded review §6 prescribes, and that
-review — including a ground-truth question the rotated
-artifact raised for that position — is open and stated in the
-run summaries. No further L2 run will be administered until
-it is settled in a new battery version. Anything this page
-says the Crucible *does* is the method above; anything it
-*will do* is labelled as such.
+SYS-L2-04 triggered the recorded review §6 prescribes, and
+that review is now settled in battery v0.3 — the rotated
+artifact's blossom ornaments appear on both sides of the
+crown, so no single-side ground truth existed for the
+position's side half; that was a battery design fault, named
+as such in v0.3's REVISION-NOTE, and runs 2–3's scores stand
+unchanged. SYS-L2-04 is re-grounded on a single-sided
+feature, but a settled review is not a passed level: **L2
+remains parked for official runs until a v0.3 run
+completes.** A v0.3 external test run — a Grok bot,
+administered by the author personally per
+`testing/GROK-TEST-KIT.md` — is prepared and pending; it will
+be recorded as a test run, not an official run, until the
+raw responses are verified and scored against the
+pre-registered keys. The trust statement above is unchanged.
+Anything this page says the Crucible *does* is the method
+above; anything it *will do* is labelled as such.
